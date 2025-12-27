@@ -3,6 +3,13 @@
 version = 4
 
 [[package]]
+name = "Flappy-Dragon"
+version = "0.1.0"
+dependencies = [
+ "bracket-lib",
+]
+
+[[package]]
 name = "adler2"
 version = "2.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -587,13 +594,6 @@ name = "find-msvc-tools"
 version = "0.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "645cbb3a84e60b7531617d5ae4e57f7e27308f6445f5abf653209ea76dec8dff"
-
-[[package]]
-name = "flappy"
-version = "0.1.0"
-dependencies = [
- "bracket-lib",
-]
 
 [[package]]
 name = "flate2"
